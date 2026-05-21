@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Facilita Compra",
+    "slug": "facilita-compra",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#2563EB",
+      "resizeMode": "contain"
+    },
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.facilitacompra.app" },
+    "android": { "package": "com.facilitacompra.app", "adaptiveIcon": { "backgroundColor": "#2563EB" } },
+    "web": { "bundler": "metro" }
+  }
+}

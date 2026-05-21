@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+.expo/
+.expo-shared/
+*.log
+.DS_Store
+coverage/
+.vscode/
+.idea/
+backend/storage/
